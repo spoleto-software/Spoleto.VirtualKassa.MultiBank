@@ -67,10 +67,10 @@ namespace Spoleto.VirtualKassa.MultiBank.Models
         public decimal ProceedsCard { get; set; }
 
         [JsonPropertyName("vat")]
-        public decimal Vat { get; set; }
+        public decimal? Vat { get; set; }
 
         [JsonPropertyName("vat_ret")]
-        public decimal VatRet { get; set; }
+        public decimal? VatRet { get; set; }
 
         [JsonPropertyName("proceeds")]
         public decimal Proceeds { get; set; }

@@ -74,7 +74,7 @@ namespace Spoleto.VirtualKassa.MultiBank.Models
         public string Label { get; set; }
 
         [JsonPropertyName("VAT")]
-        public decimal VAT { get; set; }
+        public decimal? VAT { get; set; }
 
         [JsonPropertyName("Name")]
         public string Name { get; set; }
@@ -88,8 +88,8 @@ namespace Spoleto.VirtualKassa.MultiBank.Models
         [JsonPropertyName("receipt_item_gnk_barcode")]
         public string ReceiptItemGnkBarcode { get; set; }
 
-        [JsonPropertyName("vat")]
-        public double Vat { get; set; }
+        //[JsonPropertyName("vat")]
+        //public double Vat { get; set; }
 
         [JsonPropertyName("receipt_item_gnk_name")]
         public string ReceiptItemGnkName { get; set; }
@@ -110,10 +110,10 @@ namespace Spoleto.VirtualKassa.MultiBank.Models
         public int ReceiptItemGnkAmount { get; set; }
 
         [JsonPropertyName("receipt_item_per_vat")]
-        public decimal ReceiptItemPerVat { get; set; }
+        public decimal? ReceiptItemPerVat { get; set; }
 
         [JsonPropertyName("receipt_item_gnk_vat")]
-        public decimal ReceiptItemGnkVat { get; set; }
+        public decimal? ReceiptItemGnkVat { get; set; }
 
         [JsonPropertyName("receipt_item_classifier_class_code")]
         public string ReceiptItemClassifierClassCode { get; set; }
